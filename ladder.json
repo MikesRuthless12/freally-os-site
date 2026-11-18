@@ -1,10 +1,10 @@
 {
   "note": "The public version ladder. `version` and `phase` must equal the private roadmap's ladder, row for row (the ladder gate, `cargo xtask ci`); `summary` is written for the site and never copied from a private document. States: done, planned, goal, later.",
   "rungs": [
-    { "version": "v0.1.0", "phase": "0", "state": "planned", "summary": "The foundation: its own bootloader checks a signed system image and paints the screen, and every quality check runs on every change." },
-    { "version": "v0.2.0", "phase": "1", "state": "planned", "summary": "Freally Core, the kernel: memory, interrupts, timers, a scheduler and messages. The first program starts, and a crash leaves a report." },
-    { "version": "v0.3.0", "phase": "2", "state": "planned", "summary": "Services and drivers: every processor core, the screen, keyboard and mouse, and updates that fall back on their own if they fail." },
-    { "version": "v0.4.0", "phase": "3", "state": "planned", "summary": "First light: the desktop, a terminal, a shell, and Monitor, which explains every process. The desktop in under 3 seconds." },
+    { "version": "v0.1.0", "phase": "0", "state": "done", "summary": "The foundation: its own bootloader checks a signed system image and paints the screen, and every quality check runs on every change." },
+    { "version": "v0.2.0", "phase": "1", "state": "done", "summary": "Freally Core, the kernel: memory, interrupts, timers, a scheduler and messages. The first program starts, and a crash leaves a report." },
+    { "version": "v0.3.0", "phase": "2", "state": "done", "summary": "Services and drivers: every processor core, the screen, keyboard and mouse, and updates that fall back on their own if they fail." },
+    { "version": "v0.4.0", "phase": "3", "state": "done", "summary": "First light: the desktop, a terminal, a shell, and Monitor, which explains every process. The desktop in under 3 seconds." },
     { "version": "v0.5.0", "phase": "4", "state": "goal", "summary": "The real laptop: Freally OS starts from a USB stick on its first laptop." },
     { "version": "v0.6.0", "phase": "5", "state": "later", "summary": "Developer tools: replace a running service in place, and roll it back, without a restart." },
     { "version": "v0.7.0", "phase": "6", "state": "later", "summary": "Storage, encrypted local accounts, Settings and Files." },

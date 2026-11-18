@@ -1,0 +1,5 @@
+# LF everywhere: the publish step archives what is committed.
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.woff2 binary

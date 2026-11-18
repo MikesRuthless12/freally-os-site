@@ -1,0 +1,7 @@
+# The Freally OS docs site's own (private) repository, nested at the public
+# repository's site/ (which that repository ignores). Only the site is tracked
+# here, and only the site is ever deployed.
+#
+# ⛔ The private planning documents never come here: no Markdown at all.
+*.md
+node_modules/

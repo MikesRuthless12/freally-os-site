@@ -86,6 +86,7 @@
   "ladder.rung.v0.1.0": "La base: su propio cargador de arranque comprueba una imagen del sistema firmada y dibuja la pantalla, y cada control de calidad se ejecuta en cada cambio.",
   "ladder.rung.v0.10.0": "USB.",
   "ladder.rung.v0.11.0": "Sonido.",
+  "ladder.rung.v0.11.5": "Juntos: invita a cualquiera, en cualquier ordenador o teléfono, con un enlace o un código QR, a trabajar contigo en las apps que compartes.",
   "ladder.rung.v0.12.0": "El propio lenguaje de programación de Freally, primera versión.",
   "ladder.rung.v0.13.0": "El entorno aislado de apps y Freally Guard.",
   "ladder.rung.v0.14.0": "Programas de Linux en la terminal.",

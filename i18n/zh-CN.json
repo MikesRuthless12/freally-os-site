@@ -86,6 +86,7 @@
   "ladder.rung.v0.1.0": "基础：自己的引导程序检查已签名的系统映像并绘制屏幕，每项质量检查在每次改动时都会运行。",
   "ladder.rung.v0.10.0": "USB。",
   "ladder.rung.v0.11.0": "声音。",
+  "ladder.rung.v0.11.5": "一起：用链接或二维码邀请任何人，无论用哪台电脑或手机，在你共享的应用里和你一起工作。",
   "ladder.rung.v0.12.0": "Freally 自己的编程语言，第一版。",
   "ladder.rung.v0.13.0": "应用沙盒，以及 Freally Guard。",
   "ladder.rung.v0.14.0": "终端中的 Linux 程序。",

@@ -12,6 +12,7 @@
     { "version": "v0.9.0", "phase": "8", "state": "later", "summary": "Networking, and online updates that ask first." },
     { "version": "v0.10.0", "phase": "9", "state": "later", "summary": "USB." },
     { "version": "v0.11.0", "phase": "10", "state": "later", "summary": "Sound." },
+    { "version": "v0.11.5", "phase": "10.5", "state": "later", "summary": "Together: invite anyone, on any computer or phone, by a link or a QR code, to work with you in the apps you share." },
     { "version": "v0.12.0", "phase": "11", "state": "later", "summary": "Freally's own programming language, first version." },
     { "version": "v0.13.0", "phase": "12", "state": "later", "summary": "The app sandbox, and Freally Guard." },
     { "version": "v0.14.0", "phase": "13", "state": "later", "summary": "Linux programs in the terminal." },

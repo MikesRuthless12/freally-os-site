@@ -86,6 +86,7 @@
   "ladder.rung.v0.1.0": "기초: 자체 부트로더가 서명된 시스템 이미지를 확인하고 화면을 그리며, 모든 품질 검사가 변경마다 실행됩니다.",
   "ladder.rung.v0.10.0": "USB.",
   "ladder.rung.v0.11.0": "소리.",
+  "ladder.rung.v0.11.5": "함께: 어떤 컴퓨터나 휴대폰을 쓰는 사람이든 링크나 QR 코드로 초대해, 공유한 앱에서 함께 작업하세요.",
   "ladder.rung.v0.12.0": "Freally만의 프로그래밍 언어, 첫 버전.",
   "ladder.rung.v0.13.0": "앱 샌드박스와 Freally Guard.",
   "ladder.rung.v0.14.0": "터미널의 Linux 프로그램.",

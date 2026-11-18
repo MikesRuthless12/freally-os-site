@@ -86,6 +86,7 @@
   "ladder.rung.v0.1.0": "A base: seu próprio bootloader confere uma imagem do sistema assinada e desenha a tela, e cada verificação de qualidade roda a cada mudança.",
   "ladder.rung.v0.10.0": "USB.",
   "ladder.rung.v0.11.0": "Som.",
+  "ladder.rung.v0.11.5": "Juntos: convide qualquer pessoa, em qualquer computador ou celular, por um link ou um código QR, para trabalhar com você nos apps que você compartilha.",
   "ladder.rung.v0.12.0": "A linguagem de programação do Freally, primeira versão.",
   "ladder.rung.v0.13.0": "A sandbox de apps e o Freally Guard.",
   "ladder.rung.v0.14.0": "Programas do Linux no terminal.",

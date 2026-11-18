@@ -86,6 +86,7 @@
   "ladder.rung.v0.1.0": "Das Fundament: Ein eigener Bootloader prüft ein signiertes System-Image und zeichnet den Bildschirm, und jede Qualitätsprüfung läuft bei jeder Änderung.",
   "ladder.rung.v0.10.0": "USB.",
   "ladder.rung.v0.11.0": "Ton.",
+  "ladder.rung.v0.11.5": "Gemeinsam: Laden Sie jeden ein, an jedem Computer oder Handy, per Link oder QR-Code, um mit Ihnen in den Apps zu arbeiten, die Sie teilen.",
   "ladder.rung.v0.12.0": "Freallys eigene Programmiersprache, erste Version.",
   "ladder.rung.v0.13.0": "Die App-Sandbox und Freally Guard.",
   "ladder.rung.v0.14.0": "Linux-Programme im Terminal.",
